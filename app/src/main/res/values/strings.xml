@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">SnapSize</string>
+    <string-array name="shape_options">
+        <item>Cuadrado</item>
+        <item>Círculo</item>
+    </string-array>
+
+    <string name="distance_format">Distancia: %s cm</string>
+    <string name="size_format">Tamaño: %s x %s cm</string>
+    <string name="history_image_desc">Imagen de medición histórica</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Para Android 10+ -->
+    <external-path name="external_storage_root" path="." />
+    <!-- Para acceso a la carpeta Downloads -->
+    <external-path name="downloads" path="Download" />
+</paths>
